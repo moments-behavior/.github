@@ -11,7 +11,7 @@ keypoint annotation.
 ## Projects
 
 - **[orange](https://github.com/moments-behavior/orange)** — video capture
-- **indigo** — robot control *(coming soon)*
+- **[indigo](https://github.com/moments-behavior/indigo)** — robot control
 - **[red](https://github.com/moments-behavior/red)** — keypoint annotation
 
 [Documentation →](https://moments-behavior.github.io/docs/)
